@@ -23,3 +23,17 @@ BB023,sudo / doas in a build script
 BB025,curl … | sh
 BB026,eval", "${!var}", "base64 -d — flagged as unscannable", not ""safe"""
 BB027,fork bomb
+
+for adding to Build.sh file after bb init
+    SOURCES|SRCS     
+    HEADERS
+    DEPS|DEPENDS
+    ORDER_DEPS
+    INCLUDES
+    EXPORT_INCLUDES
+    DEFINES
+    FLAGS
+    OUTPUTS|OUT
+    CMD
+    TYPE
+    ALWAYS
